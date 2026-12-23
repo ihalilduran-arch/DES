@@ -1,0 +1,8 @@
+﻿*.exe
+*.zip
+*.tmp
+preferences.xml
+preview.png
+!docs/preview.png
+*.jpg
+Ornekler/
